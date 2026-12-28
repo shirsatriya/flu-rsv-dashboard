@@ -1,7 +1,11 @@
 # Flu & RSV Hospital Admissions Tracker: Requirements and User Stories
 
 **Status:** Written after the build, to document what the product must do and how each requirement is checked.
+
+
 **Product:** Live Streamlit dashboard of CDC weekly hospital admissions for influenza and RSV, by state.
+
+
 **Data source:** CDC hospital admissions data, retrieved through the Delphi Epidata API.
 
 ---
