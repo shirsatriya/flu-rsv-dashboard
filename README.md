@@ -52,3 +52,5 @@ streamlit run app.py
 - Data flow: how the app loads data and falls back to the backup file
 
 <img src="docs/process-flow.png" width="500" alt="Process flow of the Flu & RSV tracker">
+
+- Project board: <img src="docs/jira-board.png" width="700" alt="Jira board for the Flu & RSV tracker">
