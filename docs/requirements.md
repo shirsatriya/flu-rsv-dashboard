@@ -112,3 +112,9 @@ These are intended users used to shape the requirements. They are not interview 
 | US-3 | FR-3, FR-8 |
 | US-4 | FR-9 |
 | US-5 | FR-1, FR-10, FR-11, NFR-1, NFR-2 |
+
+## Documentation
+- [Requirements and user stories](docs/requirements.md)
+- Data flow: how the app loads data and falls back to the backup file
+
+<img src="docs/process-flow.png" width="500" alt="Process flow of the Flu & RSV tracker">
