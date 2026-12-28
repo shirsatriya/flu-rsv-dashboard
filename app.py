@@ -136,7 +136,16 @@ st.caption(
 )
 if source == "backup":
     st.warning("Live data is unavailable right now, so this page is showing the saved backup.")
-
+newest = data.dropna(subset=["value"])["date"].max()
+data_age_days = (pd.Timestamp(dt.date.today()) - newest).days
+st.caption(f"Data through week ending {newest:%b %d, %Y}.")
+if data_age_days > 21:
+    st.warning(
+        f"The newest data is from the week ending {newest:%b %d, %Y}, "
+        f"which was {data_age_days} days ago. The CDC feed may have stopped "
+        "updating, so these numbers may be out of date."
+    )
+    
 with st.sidebar:
     st.header("Controls")
     disease = st.radio("Disease", ["Flu", "RSV"])
