@@ -46,3 +46,9 @@ streamlit run app.py
 - `requirements.txt`: Python libraries needed to run it
 - `flu_rsv_backup.csv`: saved data used if the live API is unavailable
 - `01_explore_data.ipynb`: notebook used to explore the data before building the dashboard
+
+## Documentation
+- [Requirements and user stories](docs/requirements.md)
+- Data flow: how the app loads data and falls back to the backup file
+
+<img src="docs/process-flow.png" width="500" alt="Process flow of the Flu & RSV tracker">
