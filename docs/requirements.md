@@ -50,6 +50,7 @@ These are intended users used to shape the requirements. They are not interview 
 | FR-9 | The dashboard shall state the data source, the population source, and the main limitations on the page. | Must |
 | FR-10 | The dashboard shall show a warning when it is displaying the saved backup instead of live data. | Should |
 | FR-11 | The dashboard shall show an error message and stop if neither the API nor the backup file is available. | Should |
+| FR-12 | The dashboard shall show the week ending of the newest data, and a warning with the data's age in days when that week is more than 21 days old. | Should |
 
 ## 5. Non-functional requirements
 
@@ -101,6 +102,7 @@ These are intended users used to shape the requirements. They are not interview 
 - The API keeps the same signal names and fields. **Mitigation:** the backup file keeps the page working if it does not.
 - Readers may treat the latest week as final. **Mitigation:** the revision note on the page.
 - Small states have small counts, so percent changes can swing sharply. **Mitigation:** the 5-admission minimum in the rising-states table.
+- The source feed can stop updating. **Mitigation:** the "Data through" line and the stale-data warning (FR-12).
 - The backup file goes stale over time. **Mitigation:** the on-page warning tells users when it is in use.
 
 ## 9. Traceability
@@ -110,5 +112,5 @@ These are intended users used to shape the requirements. They are not interview 
 | US-1 | FR-2, FR-4, FR-7 |
 | US-2 | FR-6 |
 | US-3 | FR-3, FR-8 |
-| US-4 | FR-9 |
+| US-4 | FR-9, FR-12 |
 | US-5 | FR-1, FR-10, FR-11, NFR-1, NFR-2 |
